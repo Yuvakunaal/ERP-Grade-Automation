@@ -112,7 +112,7 @@ python marks_main.py
 - **Browser Requirements**: Requires compatible Chrome and ChromeDriver versions.
 
 # 👨‍💻 Developer
-Kunaal – Automator & AI Enthusiast
+Kunaal – Automator & AI Enthusiast | 
 **Built with ❤️ for CBIT students to easily track their academic performance.**
 
 # 🙏 Acknowledgments
