@@ -15,9 +15,11 @@ import easyocr
 from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from dotenv import load_dotenv
+load_dotenv()
 
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = os.getenv('OPENROUTER_API_KEY')
 OPENROUTER_MODEL = "mistralai/mistral-7b-instruct"
 
 def prompt_credentials():

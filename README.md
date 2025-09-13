@@ -34,18 +34,23 @@
 ## 📦 Installation & Setup
 
 ### Prerequisites
+
 - Python 3.8 or higher
 - Google Chrome browser
 - ChromeDriver compatible with your Chrome version
 
 ### Clone and Install
+
 ```bash
 git clone https://github.com/Yuvakunaal/ERP-Grade-Automation.git
 cd ERP-Grade-Automation
 pip install -r requirements.txt
 ```
+
 ### Environment Configuration
+
 - Create a .env file with the following variables:
+
   ```env
   # Student credentials (comma-separated)
   STUDENT_IDS=160122771031,160122771059,160122771063
@@ -54,7 +59,9 @@ pip install -r requirements.txt
   # OpenRouter API Configuration
   OPENROUTER_API_KEY=your-openrouter-api-key-here
   ```
+
 ### 🔑 How to Get OpenRouter API Key
+
 1. Go to [https://openrouter.ai/](https://openrouter.ai/).
 2. Log in with your account.
 3. Go to **Settings**.
@@ -64,11 +71,13 @@ pip install -r requirements.txt
 7. Paste it as the value of the `OPENROUTER_API_KEY` variable in your project (.env).
 
 ### Run the Application
+
 ```bash
 python marks_main.py
 ```
 
-**The application will**: 
+**The application will**:
+
 1. Launch automated browser sessions for each student
 2. Navigate to the CBIT ERP portal and login
 3. Extract marks data through OCR
@@ -78,21 +87,25 @@ python marks_main.py
 # 🎯 How It Works
 
 ## Automated Navigation
+
 - Logs into CBIT ERP portal using student credentials.
 - Navigates through multiple menu layers to reach marks data.
 - Captures screenshots at each step for debugging.
 
 ## Data Extraction
+
 - Uses EasyOCR to extract text from marks screenshots.
 - Processes raw text through OpenRouter AI to structure SGPA/CGPA data.
 - Creates a comprehensive dataset of academic performance.
 
 ## Visualization & Reporting
+
 - Generates interactive SGPA trend graphs for each student.
 - Creates horizontal markdown tables of semester performance.
 - Produces AI-generated personalized academic summaries.
 
 ## Output
+
 - Creates `sgpa_results.md` with all student data in markdown format.
 - Launches a Gradio web interface with three tabs:
   - **SGPA Table**: Complete dataset of all students' performance.
@@ -100,22 +113,26 @@ python marks_main.py
   - **Student Report Card**: Personalized reports with AI insights.
 
 # 🛡️ Security Features
+
 - **No Data Storage**: Credentials are only used during the session and not stored.
 - **Environment Variables**: Sensitive data is stored in `.env` files, not in code.
 - **Automatic Cleanup**: All screenshots are deleted after processing.
 - **Browser Security**: Uses standard user agents and avoids suspicious patterns.
 
 # ⚠️ Limitations
+
 - **ERP Compatibility**: Dependent on CBIT's ERP structure remaining unchanged.
 - **OCR Accuracy**: Text recognition depends on screenshot quality.
 - **API Limits**: Subject to OpenRouter API rate limits.
 - **Browser Requirements**: Requires compatible Chrome and ChromeDriver versions.
 
 # 👨‍💻 Developer
-Kunaal – Automator & AI Enthusiast | 
+
+Kunaal – Automator & AI Enthusiast |
 **Built with ❤️ for CBIT students to easily track their academic performance.**
 
 # 🙏 Acknowledgments
+
 - CBIT for providing the ERP platform.
 - OpenRouter for AI API access.
 - Selenium and EasyOCR communities for excellent documentation.
